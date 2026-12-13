@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img" aria-label="test-logo">
+  <g>
+    <rect x="0" y="0" width="64" height="64" rx="14" fill="#1F3A5F"/>
+    <rect x="14" y="16" width="36" height="8" rx="2" fill="#F2A541"/>
+    <rect x="28" y="16" width="8" height="32" rx="2" fill="#F2A541"/>
+  </g>
+  <text x="80" y="42" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F3A5F">test<tspan fill="#F2A541">-</tspan>logo</text>
+</svg>
